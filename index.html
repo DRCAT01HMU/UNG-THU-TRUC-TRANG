@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tổng Quan Toàn Diện về Ung Thư Trực Tràng</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Tailwind's gray-50 */
+        }
+
+        .table-header-sticky th {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+        
+        /* Active state for navigation */
+        .nav-link.active {
+            background-color: #3b82f6; /* Tailwind's blue-500 */
+            color: white;
+            font-weight: 600;
+        }
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            z-index: 9999;
+            color: rgba(156, 163, 175, 0.15); /* gray-400 with opacity */
+            font-size: 6vw; /* Responsive font size */
+            font-weight: 700;
+            pointer-events: none;
+            user-select: none;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+
+<body class="text-gray-800">
+
+    <!-- Watermark -->
+    <div class="watermark">TEAMDRCAT</div>
+
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center">
+            <h1 class="text-3xl md:text-4xl font-bold text-blue-600">Tổng Quan Toàn Diện về Ung Thư Trực Tràng</h1>
+            <p class="mt-2 text-md md:text-lg text-gray-600">Dữ liệu được biên soạn và tổng hợp bởi TEAMDRCAT dựa trên kiến thức chuẩn Y Hà Nội và các Hướng dẫn Y Khoa cập nhật.</p>
+        </div>
+    </header>
+
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="lg:flex lg:space-x-8">
+
+            <!-- Sticky Navigation (Desktop) -->
+            <aside class="hidden lg:block w-1/4 xl:w-1/5">
+                <div id="desktop-nav" class="sticky top-8">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-4">Mục lục</h3>
+                    <nav class="flex flex-col space-y-2">
+                        <a href="#section-1" class="nav-link px-4 py-2 rounded-md text-gray-700 hover:bg-gray-200 transition-colors">1. Dịch tễ & Yếu tố nguy cơ</a>
+                        <a href="#section-2" class="nav-link px-4 py-2 rounded-md text-gray-700 hover:bg-gray-200 transition-colors">2. Giải phẫu bệnh</a>
+                        <a href="#section-3" class="nav-link px-4 py-2 rounded-md text-gray-700 hover:bg-gray-200 transition-colors">3. Chẩn đoán</a>
+                        <a href="#section-4" class="nav-link px-4 py-2 rounded-md text-gray-700 hover:bg-gray-200 transition-colors">4. Phân loại Giai đoạn (TNM)</a>
+                        <a href="#section-5" class="nav-link px-4 py-2 rounded-md text-gray-700 hover:bg-gray-200 transition-colors">5. Nguyên tắc & Phương pháp Điều trị</a>
+                        <a href="#section-6" class="nav-link px-4 py-2 rounded-md text-gray-700 hover:bg-gray-200 transition-colors">6. Quản lý Tình huống Đặc biệt & Biến chứng</a>
+                        <a href="#section-7" class="nav-link px-4 py-2 rounded-md text-gray-700 hover:bg-gray-200 transition-colors">7. Theo dõi & Tiên lượng</a>
+                    </nav>
+                </div>
+            </aside>
+            
+            <!-- Mobile Navigation -->
+            <div class="lg:hidden mb-6">
+                 <select id="mobile-nav" class="w-full p-3 border rounded-md shadow-sm bg-white">
+                    <option value="#section-1">1. Dịch tễ & Yếu tố nguy cơ</option>
+                    <option value="#section-2">2. Giải phẫu bệnh</option>
+                    <option value="#section-3">3. Chẩn đoán</option>
+                    <option value="#section-4">4. Phân loại Giai đoạn (TNM)</option>
+                    <option value="#section-5">5. Nguyên tắc & Phương pháp Điều trị</option>
+                    <option value="#section-6">6. Quản lý Tình huống Đặc biệt & Biến chứng</option>
+                    <option value="#section-7">7. Theo dõi & Tiên lượng</option>
+                </select>
+            </div>
+
+            <!-- Main Content -->
+            <main class="w-full lg:w-3/4 xl:w-4/5">
+                <div class="space-y-12">
+                    
+                    <!-- Section 1: Dịch tễ học và Yếu tố nguy cơ -->
+                    <section id="section-1" class="bg-white p-6 rounded-lg shadow-lg">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
+                            1. Dịch tễ học và Yếu tố nguy cơ
+                        </h2>
+                        <div class="overflow-x-auto">
+                            <table class="min-w-full divide-y divide-gray-200">
+                                <thead class="bg-blue-600 table-header-sticky">
+                                    <tr>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Hạng mục</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Chi tiết</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200">
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Tần suất và Dịch tễ chung</td>
+                                        <td class="px-6 py-4">
+                                            <ul class="list-disc list-inside space-y-1">
+                                                <li>Là loại ung thư thường gặp của đường tiêu hóa, chiếm khoảng 35% ung thư đại trực tràng ở Châu Âu.</li>
+                                                <li>Tần suất gặp: 15 - 25/100.000 người.</li>
+                                                <li>Tại Việt Nam: xếp thứ 5, tần suất tăng từ 11,4/100.000 (2000) lên 26,3/100.000 (2018).</li>
+                                                <li>Gặp nhiều hơn ở nam giới, tăng dần theo tuổi, ít gặp ở người < 40 tuổi.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                    <tr class="bg-gray-50 hover:bg-gray-100">
+                                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Các bệnh lý tiền ung thư</td>
+                                        <td class="px-6 py-4">
+                                            <ul class="list-disc list-inside space-y-1">
+                                                <li><b>Polyp trực tràng</b>: Nguy cơ tăng theo số lượng, kích thước, độ loạn sản, và thể mô học (dạng nhung mao có nguy cơ cao nhất).</li>
+                                                <li><b>Bệnh viêm loét đại trực tràng chảy máu (UC)</b>: Nguy cơ ung thư hóa cao (đến 25% sau 20 năm).</li>
+                                                <li><b>Bệnh Crohn trực tràng</b>: Nguy cơ thấp hơn.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                     <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Yếu tố di truyền</td>
+                                        <td class="px-6 py-4">
+                                            <ul class="list-disc list-inside space-y-1">
+                                                <li><b>Bệnh đa polyp tuyến gia đình (FAP)</b>: Bệnh di truyền, nguy cơ ung thư hóa gần 100% nếu không điều trị.</li>
+                                                <li><b>Hội chứng Lynch (HNPCC)</b>: Ung thư di truyền không do polyp, do đột biến gen sửa chữa (MLH1, MSH2, MSH6, etc.). Đặc trưng: ung thư ở tuổi trẻ (<50), tiền sử gia đình mạnh.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                    <tr class="bg-gray-50 hover:bg-gray-100">
+                                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Yếu tố Môi trường & Lối sống</td>
+                                        <td class="px-6 py-4">
+                                            <ul class="list-disc list-inside space-y-1">
+                                                <li><b>Chế độ ăn</b>: Ăn nhiều thịt đỏ/thức ăn nhanh làm tăng nguy cơ; ăn nhiều chất xơ làm giảm nguy cơ.</li>
+                                                <li><b>Thói quen</b>: Hút thuốc lá và uống rượu mạnh làm tăng nguy cơ.</li>
+                                                <li><b>Lối sống</b>: Ít vận động, béo phì làm tăng nguy cơ.</li>
+                                                <li><b>Thuốc</b>: Sử dụng NSAID thường xuyên có thể làm giảm nguy cơ.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <!-- Section 2: Giải phẫu bệnh -->
+                    <section id="section-2" class="bg-white p-6 rounded-lg shadow-lg">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" /></svg>
+                            2. Giải phẫu bệnh
+                        </h2>
+                         <div class="overflow-x-auto">
+                            <table class="min-w-full divide-y divide-gray-200">
+                                <thead class="bg-blue-600 table-header-sticky">
+                                    <tr>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Hạng mục</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Chi tiết</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200">
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Đại thể (Phân loại Borrmann)</td>
+                                        <td class="px-6 py-4">
+                                            <ul class="list-disc list-inside space-y-1">
+                                                <li><b>Thể u sùi</b>: U sùi vào lòng ruột, ít gặp.</li>
+                                                <li><b>Thể loét sùi</b>: Loét bờ cao, đáy cứng, dễ chảy máu. Thể gặp nhiều nhất.</li>
+                                                <li><b>Thể loét thâm nhiễm cứng</b>: Loét, ranh giới không rõ.</li>
+                                                <li><b>Thể thâm nhiễm cứng</b>: Thành trực tràng dày cứng, gây hẹp, rất ít gặp.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                    <tr class="bg-gray-50 hover:bg-gray-100">
+                                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Vi thể (Mô học)</td>
+                                        <td class="px-6 py-4">
+                                            <ul class="list-disc list-inside space-y-1">
+                                                <li><b>Phổ biến nhất</b>: Ung thư biểu mô tuyến (Adenocarcinoma) chiếm 97%.</li>
+                                                <li><b>Hiếm gặp hơn</b>: Dạng nhầy, tế bào nhẫn, tế bào nhỏ, tủy, không biệt hóa.</li>
+                                                <li><b>Độ biệt hóa</b>: Cao (tốt), vừa, kém. Tiên lượng tốt nhất ở độ biệt hóa cao.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                     <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Sự phát triển và Di căn</td>
+                                        <td class="px-6 py-4">
+                                            <ul class="list-disc list-inside space-y-1">
+                                                <li><b>Tại chỗ</b>: Xâm lấn qua các lớp thành trực tràng ra các tạng lân cận (bàng quang, tiền liệt tuyến, tử cung, âm đạo).</li>
+                                                <li><b>Di căn hạch</b>: Theo chặng từ hạch cạnh trực tràng lên các hạch mạc treo và động mạch chủ.</li>
+                                                <li><b>Di căn theo đường máu</b>: Chủ yếu đến gan (qua tĩnh mạch cửa) và phổi (qua tĩnh mạch chủ).</li>
+                                                <li><b>Di căn xa khác</b>: Phúc mạc, xương, não.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <!-- Section 3: Chẩn đoán -->
+                    <section id="section-3" class="bg-white p-6 rounded-lg shadow-lg">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+                            3. Chẩn đoán
+                        </h2>
+                        <div class="overflow-x-auto">
+                            <table class="min-w-full divide-y divide-gray-200">
+                                <thead class="bg-blue-600 table-header-sticky">
+                                    <tr>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Hạng mục</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Chi tiết</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200">
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Triệu chứng Lâm sàng</td>
+                                        <td class="px-6 py-4">
+                                            <ul class="list-disc list-inside space-y-1">
+                                                <li><b>Triệu chứng cơ năng</b>: Chảy máu trực tràng (máu đỏ tươi), hội chứng trực tràng (mót rặn, đi ngoài nhầy), thay đổi thói quen đại tiện, phân dẹt.</li>
+                                                <li><b>Triệu chứng toàn thân</b>: Gầy sút, mệt mỏi, thiếu máu không rõ nguyên nhân.</li>
+                                                <li><b>Thăm trực tràng</b>: Rất quan trọng, có thể sờ thấy khối u, đánh giá vị trí, kích thước, độ di động.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                    <tr class="bg-gray-50 hover:bg-gray-100">
+                                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Chẩn đoán hình ảnh & CLS</td>
+                                        <td class="px-6 py-4">
+                                            <ul class="list-disc list-inside space-y-1">
+                                                <li><b>Nội soi & Sinh thiết</b>: Tiêu chuẩn vàng để chẩn đoán xác định.</li>
+                                                <li><b>MRI tiểu khung</b>: Tốt nhất để đánh giá giai đoạn tại chỗ (T, N, CRM).</li>
+                                                <li><b>Siêu âm nội soi (ERUS)</b>: Rất chính xác trong phân biệt giai đoạn T sớm (T1 vs T2).</li>
+                                                <li><b>CT ngực, bụng, chậu</b>: Đánh giá di căn xa (gan, phổi, hạch).</li>
+                                                <li><b>CEA</b>: Theo dõi sau điều trị, không dùng để chẩn đoán.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <!-- Section 4: Phân loại Giai đoạn -->
+                    <section id="section-4" class="bg-white p-6 rounded-lg shadow-lg">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" /></svg>
+                            4. Phân loại Giai đoạn (TNM - UICC 2017)
+                        </h2>
+                        <p class="mb-6 text-gray-600">Phân loại giai đoạn chính xác là nền tảng để đưa ra chiến lược điều trị tối ưu. Dưới đây là chi tiết hệ thống phân loại TNM phiên bản thứ 8.</p>
+                        
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">4.1. Chi tiết Phân loại TNM</h3>
+                        <div class="overflow-x-auto">
+                            <table class="min-w-full divide-y divide-gray-200 border">
+                                <thead class="bg-blue-600 table-header-sticky">
+                                    <tr>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Phân loại</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Định nghĩa chi tiết</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200">
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 align-top whitespace-nowrap font-medium text-gray-900">
+                                            <div class="font-bold">T - U nguyên phát</div>
+                                        </td>
+                                        <td class="px-6 py-4">
+                                            <p><b>Tis</b>: Ung thư tại chỗ (Carcinoma in situ); Tế bào u chưa vượt qua màng đáy của lớp biểu mô hoặc xâm lấn lớp đệm niêm mạc (lamina propria).</p>
+                                            <p><b>T1</b>: U xâm lấn lớp dưới niêm mạc (submucosa).</p>
+                                            <p><b>T2</b>: U xâm lấn lớp cơ (muscularis propria).</p>
+                                            <p><b>T3</b>: U xâm lấn qua lớp cơ vào mô mỡ quanh trực tràng (perirectal tissues).</p>
+                                            <blockquote class="mt-2 pl-4 border-l-4 border-blue-300 bg-blue-50 text-sm">
+                                                Phân loại T3 trên MRI rất quan trọng: T3a (<1mm), T3b (1-5mm), T3c (5-15mm), T3d (>15mm) giúp quyết định chiến lược tân bổ trợ.
+                                            </blockquote>
+                                            <p><b>T4a</b>: U xâm lấn bề mặt phúc mạc tạng (visceral peritoneum).</p>
+                                            <p><b>T4b</b>: U xâm lấn trực tiếp hoặc dính vào các tạng hay cấu trúc lân cận.</p>
+                                        </td>
+                                    </tr>
+                                    <tr class="bg-gray-50 hover:bg-gray-100">
+                                        <td class="px-6 py-4 align-top whitespace-nowrap font-medium text-gray-900">
+                                           <div class="font-bold">N - Hạch vùng</div>
+                                        </td>
+                                        <td class="px-6 py-4">
+                                            <p><b>N0</b>: Không có di căn hạch vùng.</p>
+                                            <p><b>N1</b>: Di căn 1-3 hạch vùng.</p>
+                                            <ul class="list-['-_'] list-inside ml-4 text-sm">
+                                                <li><b>N1a</b>: Di căn 1 hạch.</li>
+                                                <li><b>N1b</b>: Di căn 2-3 hạch.</li>
+                                                <li><b>N1c</b>: Có nốt vệ tinh của u (tumor deposit(s)) trong mô mỡ mà không có di căn hạch.</li>
+                                            </ul>
+                                            <p><b>N2</b>: Di căn ≥ 4 hạch vùng.</p>
+                                            <ul class="list-['-_'] list-inside ml-4 text-sm">
+                                                <li><b>N2a</b>: Di căn 4-6 hạch.</li>
+                                                <li><b>N2b</b>: Di căn ≥ 7 hạch.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 align-top whitespace-nowrap font-medium text-gray-900">
+                                           <div class="font-bold">M - Di căn xa</div>
+                                        </td>
+                                        <td class="px-6 py-4">
+                                            <p><b>M0</b>: Không có di căn xa.</p>
+                                            <p><b>M1</b>: Có di căn xa.</p>
+                                             <ul class="list-['-_'] list-inside ml-4 text-sm">
+                                                <li><b>M1a</b>: Di căn đến 1 tạng hoặc vị trí (ví dụ: chỉ gan hoặc chỉ phổi), không di căn phúc mạc.</li>
+                                                <li><b>M1b</b>: Di căn đến ≥ 2 tạng hoặc vị trí, không di căn phúc mạc.</li>
+                                                <li><b>M1c</b>: Có di căn phúc mạc (có hoặc không có di căn tạng khác).</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        
+                        <h3 class="text-xl font-semibold text-gray-800 mt-8 mb-3">4.2. Ý nghĩa của các Phân loại Bệnh học Đặc biệt</h3>
+                         <div class="overflow-x-auto">
+                            <table class="min-w-full divide-y divide-gray-200 border">
+                                <thead class="bg-gray-100">
+                                    <tr>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">Phân loại</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">Mô tả & Ý nghĩa lâm sàng</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200">
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 align-top font-medium text-gray-900">Mức độ xâm lấn dưới niêm mạc (Kikuchi)</td>
+                                        <td class="px-6 py-4">Áp dụng cho u T1. Giúp quyết định giữa cắt tại chỗ và phẫu thuật triệt căn.<br>
+                                            • <b>sm1</b> (1/3 trên): Nguy cơ di căn hạch thấp, có thể cân nhắc cắt tại chỗ.<br>
+                                            • <b>sm2</b> (1/3 giữa) & <b>sm3</b> (1/3 dưới): Nguy cơ di căn hạch cao hơn, thường cần phẫu thuật triệt căn.</td>
+                                    </tr>
+                                    <tr class="bg-gray-50 hover:bg-gray-100">
+                                        <td class="px-6 py-4 align-top font-medium text-gray-900">Mức độ đáp ứng điều trị (TRG)</td>
+                                        <td class="px-6 py-4">Đánh giá trên bệnh phẩm sau điều trị tân bổ trợ, là yếu tố tiên lượng quan trọng.<br>
+                                            • <b>TRG 0-1</b> (Đáp ứng hoàn toàn/gần hoàn toàn): Tế bào u được thay thế phần lớn bởi mô xơ. Tiên lượng rất tốt.<br>
+                                            • <b>TRG 3</b> (Đáp ứng kém): Còn lại nhiều tế bào u, ít hoặc không có xơ hóa. Tiên lượng xấu hơn.</td>
+                                    </tr>
+                                     <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 align-top font-medium text-gray-900">Đáp ứng hoàn toàn giải phẫu bệnh (pCR)</td>
+                                        <td class="px-6 py-4">Được định nghĩa là <b>ypT0N0</b>. Không còn tế bào ung thư sống ở cả u nguyên phát và hạch vùng sau điều trị tân bổ trợ. Đây là yếu tố tiên lượng tốt nhất.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <!-- Section 5: Điều trị -->
+                    <section id="section-5" class="bg-white p-6 rounded-lg shadow-lg">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M12 14l9-5-9-5-9 5 9 5z" /><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222 4 2.222V20M12 14L8 11.778 4 14v-7.5l4 2.222 4-2.222V14z" /></svg>
+                            5. Nguyên tắc & Phương pháp Điều trị
+                        </h2>
+                         <p class="mb-6 text-gray-600">Điều trị ung thư trực tràng là một quá trình phức tạp, đòi hỏi sự phối hợp đa chuyên khoa và được cá thể hóa cho từng bệnh nhân dựa trên giai đoạn bệnh, vị trí u, và thể trạng chung.</p>
+                        
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">5.1. Chiến lược Điều trị theo Giai đoạn</h3>
+                        <div class="overflow-x-auto">
+                           <table class="min-w-full divide-y divide-gray-200 border">
+                                <thead class="bg-blue-600 table-header-sticky">
+                                    <tr>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Giai đoạn</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Đặc điểm</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Chiến lược điều trị chính</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200">
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 font-medium">Giai đoạn 0 (Tis)</td>
+                                        <td class="px-6 py-4">U tại chỗ, chưa xâm lấn.</td>
+                                        <td class="px-6 py-4"><b>Cắt tại chỗ qua nội soi</b> (EMR, ESD) hoặc phẫu thuật (TEM/TAMIS).</td>
+                                    </tr>
+                                    <tr class="bg-gray-50 hover:bg-gray-100">
+                                        <td class="px-6 py-4 font-medium">Giai đoạn I (T1-T2, N0)</td>
+                                        <td class="px-6 py-4">U xâm lấn nhưng chưa di căn hạch.</td>
+                                        <td class="px-6 py-4">• <b>T1 nguy cơ thấp</b>: Cắt tại chỗ, theo dõi.<br>• <b>T1 nguy cơ cao / T2</b>: Phẫu thuật triệt căn (LAR/APR + TME).</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 font-medium">Giai đoạn II & III (T3-4 hoặc N+)</td>
+                                        <td class="px-6 py-4">U tiến triển tại chỗ/vùng.</td>
+                                        <td class="px-6 py-4"><b>Điều trị tân bổ trợ (Hóa xạ trị)</b> → <b>Phẫu thuật triệt căn (TME)</b> → <b>Hóa trị bổ trợ</b>.</td>
+                                    </tr>
+                                    <tr class="bg-gray-50 hover:bg-gray-100">
+                                        <td class="px-6 py-4 font-medium">Giai đoạn IV (M1)</td>
+                                        <td class="px-6 py-4">U đã di căn xa.</td>
+                                        <td class="px-6 py-4">• <b>Di căn có thể cắt bỏ</b>: Hóa trị toàn thân, sau đó phẫu thuật cắt u nguyên phát và tổn thương di căn.<br>• <b>Di căn không thể cắt bỏ</b>: Hóa trị toàn thân giảm nhẹ +/- Điều trị nhắm trúng đích/miễn dịch. Can thiệp tại chỗ (stent, xạ trị, HMNT) để kiểm soát triệu chứng.</td>
+                                    </tr>
+                                </tbody>
+                           </table>
+                        </div>
+
+                        <h3 class="text-xl font-semibold text-gray-800 mt-8 mb-3">5.2. Chi tiết các Phương pháp Phẫu thuật</h3>
+                        <div class="overflow-x-auto">
+                           <table class="min-w-full divide-y divide-gray-200 border">
+                                <thead class="bg-gray-100">
+                                    <tr>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">Phương pháp</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">Mô tả & Chỉ định</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200">
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 font-medium">Cắt toàn bộ mạc treo trực tràng (TME)</td>
+                                        <td class="px-6 py-4"><b>Tiêu chuẩn vàng</b>. Phẫu tích sắc bén theo mặt phẳng phôi học để lấy trọn khối trực tràng và mạc treo nguyên vẹn. Áp dụng cho mọi phẫu thuật triệt căn u trực tràng giữa và dưới.</td>
+                                    </tr>
+                                    <tr class="bg-gray-50 hover:bg-gray-100">
+                                        <td class="px-6 py-4 font-medium">Cắt thấp trước (LAR)</td>
+                                        <td class="px-6 py-4">Phẫu thuật bảo tồn cơ thắt, cắt bỏ đoạn trực tràng-sigma có u và nối lại. Chỉ định cho u trực tràng giữa và cao đủ diện cắt dưới an toàn.</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 font-medium">Cắt cụt trực tràng (APR)</td>
+                                        <td class="px-6 py-4">Phẫu thuật không bảo tồn cơ thắt. Cắt bỏ toàn bộ trực tràng, hậu môn và cơ thắt, làm hậu môn nhân tạo vĩnh viễn. Chỉ định cho u rất thấp hoặc xâm lấn cơ thắt.</td>
+                                    </tr>
+                                     <tr class="bg-gray-50 hover:bg-gray-100">
+                                        <td class="px-6 py-4 font-medium">Cắt gian cơ thắt (ISR) / TaTME</td>
+                                        <td class="px-6 py-4">Các kỹ thuật tiên tiến giúp mở rộng chỉ định bảo tồn cơ thắt cho các khối u rất thấp, ở những bệnh nhân được lựa chọn cẩn thận.</td>
+                                    </tr>
+                                </tbody>
+                           </table>
+                        </div>
+                        
+                        <h3 class="text-xl font-semibold text-gray-800 mt-8 mb-3">5.3. Chi tiết về Hóa-Xạ trị và Các liệu pháp Toàn thân</h3>
+                        <div class="overflow-x-auto">
+                           <table class="min-w-full divide-y divide-gray-200 border">
+                                <thead class="bg-gray-100">
+                                    <tr>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">Phương pháp</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">Mô tả & Mục tiêu</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200">
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 font-medium">Xạ trị Tân bổ trợ</td>
+                                        <td class="px-6 py-4">• <b>LCCRT (Dài ngày)</b>: 45-50.4 Gy trong 5-6 tuần + hóa chất. Tỷ lệ đáp ứng hoàn toàn cao.<br>• <b>SCRT (Ngắn ngày)</b>: 25 Gy trong 5 ngày. Thuận tiện hơn, ít độc tính cấp, hiệu quả tương đương về kiểm soát tại chỗ.</td>
+                                    </tr>
+                                    <tr class="bg-gray-50 hover:bg-gray-100">
+                                        <td class="px-6 py-4 font-medium">Hóa trị</td>
+                                        <td class="px-6 py-4">Dựa trên nền tảng Fluoropyrimidine.<br>• <b>Phác đồ phổ biến</b>: FOLFOX (5FU/Leucovorin + Oxaliplatin), CAPOX (Capecitabine + Oxaliplatin).<br>• <b>Bối cảnh</b>: Tân bổ trợ, bổ trợ, và giảm nhẹ.</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 font-medium">Điều trị Nhắm trúng đích & Miễn dịch</td>
+                                        <td class="px-6 py-4">Dành cho giai đoạn di căn.<br>• <b>Kháng-VEGF</b> (Bevacizumab): Chống tạo mạch.<br>• <b>Kháng-EGFR</b> (Cetuximab, Panitumumab): Chỉ định cho u không đột biến RAS (wild-type).<br>• <b>Liệu pháp miễn dịch</b> (Pembrolizumab): Rất hiệu quả cho u có MSI-High.</td>
+                                    </tr>
+                                </tbody>
+                           </table>
+                        </div>
+                    </section>
+
+                    <!-- Section 6: Biến chứng -->
+                    <section id="section-6" class="bg-white p-6 rounded-lg shadow-lg">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                           6. Quản lý Tình huống Đặc biệt & Biến chứng
+                        </h2>
+                        <div class="overflow-x-auto">
+                            <table class="min-w-full divide-y divide-gray-200">
+                                <thead class="bg-blue-600 table-header-sticky">
+                                    <tr>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Hạng mục</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Chi tiết</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200">
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Biến chứng của Bệnh</td>
+                                        <td class="px-6 py-4">
+                                            <ul class="list-disc list-inside space-y-1">
+                                                <li><b>Tắc ruột</b>: Xử trí bằng stent nội soi hoặc phẫu thuật (hậu môn nhân tạo, Hartmann).</li>
+                                                <li><b>Vỡ u / Viêm phúc mạc</b>: Phẫu thuật cấp cứu, thường là phẫu thuật Hartmann.</li>
+                                                <li><b>Rò vào tạng lân cận</b>: Rò trực tràng-bàng quang/âm đạo.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                    <tr class="bg-gray-50 hover:bg-gray-100">
+                                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Biến chứng sau Phẫu thuật</td>
+                                        <td class="px-6 py-4">
+                                            <ul class="list-disc list-inside space-y-1">
+                                                <li><b>Rò miệng nối</b>: Biến chứng nghiêm trọng nhất, xử trí tùy mức độ (bảo tồn đến phẫu thuật lại).</li>
+                                                <li><b>Nhiễm trùng, chảy máu, VTE/PE</b>: Các biến chứng phẫu thuật chung.</li>
+                                                <li><b>Rối loạn chức năng (LARS)</b>: Rất phổ biến sau LAR, quản lý triệu chứng.</li>
+                                                <li><b>Hẹp miệng nối</b>: Biến chứng muộn, xử trí bằng nong nội soi nếu có triệu chứng.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Biến chứng muộn của Xạ trị</td>
+                                        <td class="px-6 py-4">
+                                            <ul class="list-disc list-inside space-y-1">
+                                                <li><b>Viêm trực tràng chảy máu mạn tính</b>: Điều trị bằng APC qua nội soi.</li>
+                                                <li><b>Hẹp, rò, hoại tử xương</b>: Các biến chứng nặng và khó điều trị.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+                    
+                    <!-- Section 7: Theo dõi & Tiên lượng -->
+                    <section id="section-7" class="bg-white p-6 rounded-lg shadow-lg">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2z" /></svg>
+                           7. Theo dõi sau Điều trị và Tiên lượng
+                        </h2>
+                         <div class="overflow-x-auto">
+                            <table class="min-w-full divide-y divide-gray-200">
+                                <thead class="bg-blue-600 table-header-sticky">
+                                    <tr>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Hạng mục</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-white uppercase tracking-wider">Chi tiết</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200">
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Lịch trình Theo dõi</td>
+                                        <td class="px-6 py-4">
+                                            <ul class="list-disc list-inside space-y-1">
+                                                <li><b>Mục tiêu</b>: Phát hiện sớm tái phát khi còn có thể can thiệp.</li>
+                                                <li><b>Lịch trình 5 năm đầu</b>:
+                                                    <ul class="list-['-_'] list-inside ml-4">
+                                                        <li>Thăm khám & CEA: mỗi 3-6 tháng.</li>
+                                                        <li>CT ngực, bụng, chậu: hàng năm.</li>
+                                                        <li>Nội soi đại tràng: sau 1 năm, rồi mỗi 3-5 năm.</li>
+                                                    </ul>
+                                                </li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                    <tr class="bg-gray-50 hover:bg-gray-100">
+                                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Quản lý Tái phát</td>
+                                        <td class="px-6 py-4">
+                                            <ul class="list-disc list-inside space-y-1">
+                                                 <li><b>Tái phát tại chỗ</b>: Cân nhắc phẫu thuật cứu vớt (salvage surgery).</li>
+                                                 <li><b>Di căn ít ổ (Oligometastasis)</b>: Có thể điều trị triệt căn bằng phẫu thuật cắt bỏ di căn (gan, phổi) hoặc xạ phẫu.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                     <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Yếu tố Tiên lượng</td>
+                                        <td class="px-6 py-4">
+                                            <ul class="list-disc list-inside space-y-1">
+                                                <li><b>Quan trọng nhất</b>: Giai đoạn TNM lúc chẩn đoán.</li>
+                                                <li><b>Phẫu thuật</b>: Tình trạng diện cắt xung quanh (CRM). CRM dương tính là yếu tố tiên lượng rất xấu.</li>
+                                                <li><b>Đáp ứng điều trị</b>: Đạt đáp ứng hoàn toàn giải phẫu bệnh (pCR) sau điều trị tân bổ trợ là yếu tố tiên lượng rất tốt.</li>
+                                                <li><b>Sinh học phân tử</b>: MSI-High, đột biến BRAF.</li>
+                                            </ul>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+                </div>
+            </main>
+        </div>
+    </div>
+    
+    <!-- Back to Top Button -->
+    <button id="to-top-button" title="Go to top"
+        class="hidden fixed z-50 bottom-10 right-10 p-4 border-0 w-14 h-14 rounded-full shadow-md bg-blue-600 hover:bg-blue-700 text-white text-lg font-semibold transition-colors duration-300">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+            <path d="M12 4l8 8h-6v8h-4v-8H4l8-8z" />
+        </svg>
+    </button>
+
+
+    <footer class="bg-white mt-12 py-6 border-t">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-500">
+            
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Back to Top Button
+            var toTopButton = document.getElementById('to-top-button');
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    toTopButton.classList.remove('hidden');
+                } else {
+                    toTopButton.classList.add('hidden');
+                }
+            });
+            toTopButton.addEventListener('click', function() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            // Mobile Navigation
+            var mobileNav = document.getElementById('mobile-nav');
+            mobileNav.addEventListener('change', function() {
+                window.location.hash = this.value;
+            });
+            
+            // Active state for desktop navigation on scroll
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('#desktop-nav .nav-link');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        navLinks.forEach(link => {
+                            link.classList.remove('active');
+                            if (link.getAttribute('href').substring(1) === entry.target.id) {
+                                link.classList.add('active');
+                            }
+                        });
+                    }
+                });
+            }, { threshold: 0.5 }); // Adjust threshold as needed
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
+
+
